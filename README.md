@@ -14,4 +14,4 @@ Books and QGIS plugins for urban research and planning.
 - [Easy Surface](https://github.com/leejoolim2/easy-surface): contours and buildings to a DEM and a DSM (test version)
 - [Easy Massing](https://github.com/leejoolim2/easy-massing): massing studies in 3D (test version)
 - [Easy CAD2Lots](https://github.com/leejoolim2/easy-cad2lots): CAD land use plans to lots (test version)
-- [Comparable Zones](https://github.com/leejoolim2/comparable-zones): compare areas whose boundaries changed
+- [Comparable Zones](https://github.com/leejoolim2/comparable-zones): compare areas whose boundaries changed (test version)

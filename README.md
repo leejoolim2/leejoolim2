@@ -1,4 +1,4 @@
-# Joolim Lee
+# Contents
 
 Books and QGIS plugins for urban research and planning.
 
